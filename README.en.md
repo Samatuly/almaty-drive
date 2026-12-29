@@ -6,6 +6,8 @@
 
 A free 3D driving simulator set on the real streets of Almaty, Kazakhstan. No download, no install: open the link and drive.
 
+**Version:** 0.1.0 (test) · 30.12.2026
+
 ### [▶ Play now in the browser](https://samatuly.github.io/almaty-drive/)
 
 [![Almaty Drive, a 3D browser driving game set in Almaty, Kazakhstan](intro.jpg)](https://samatuly.github.io/almaty-drive/)
