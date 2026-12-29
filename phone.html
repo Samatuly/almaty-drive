@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Вождение по Алматы</title>
+<!-- Оболочка для телефона: игра внутри рамки всегда горизонтальная. Экран стоит вертикально: рамка повёрнута на четверть; повернули телефон: рамка стоит прямо -->
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0d1430;overscroll-behavior:none;touch-action:none}iframe{position:fixed;left:0;top:0;border:0;transform-origin:0 0}</style></head><body>
+<script>
+const f = document.createElement('iframe'), q = new URLSearchParams(location.search); q.set('in', '1')
+f.allow = 'fullscreen; autoplay; screen-wake-lock'; f.title = document.title; f.src = './index.html?' + q
+const fit = () => {
+  const typing = f.contentDocument && f.contentDocument.activeElement; if (typing && typing.matches('input[type=search],input[type=text]') && f.style.width) return // клавиатура сжала окно, это не поворот
+  const w = innerWidth, h = innerHeight, up = h > w; f.style.width = (up ? h : w) + 'px'; f.style.height = (up ? w : h) + 'px'; f.style.transform = up ? `translateX(${w}px) rotate(90deg)` : 'none'
+}
+fit(); document.body.append(f); addEventListener('resize', fit); addEventListener('orientationchange', () => setTimeout(fit, 300)); document.addEventListener('gesturestart', e => e.preventDefault())
+f.onload = () => { f.contentWindow.focus(); f.contentDocument.addEventListener('focusout', () => setTimeout(fit, 300)) }
+history.replaceState(null, '', './' + location.search)
+</script></body></html>

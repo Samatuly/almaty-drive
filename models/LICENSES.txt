@@ -1,0 +1,22 @@
+Модели упрощены и переделаны для игры программой tools/cars.mjs. Исходники:
+
+camry.bin   "toyota camry v80", автор sultan, CC BY 4.0
+  https://sketchfab.com/3d-models/toyota-camry-v80-98c70e5aa53446728fea4d8f448bbf33
+cobalt.bin  "chevrolet Cobalt ltz", автор uzb_rx7, CC BY 4.0
+  https://sketchfab.com/3d-models/chevrolet-cobalt-ltz-6bbacfcb4c224acda978f5ee74554b58
+lc300.bin, lc300-logo.png  "2022 Toyota Land Cruiser 300 VX.R", автор Ddiaz Design, CC BY-NC-SA 4.0
+  https://sketchfab.com/3d-models/2022-toyota-land-cruiser-300-vxr-3dfcd7904cdb4e52afa3ce59fa59e1a5
+  Только некоммерческое использование. Эта переделка распространяется на тех же условиях CC BY-NC-SA 4.0.
+
+Машины только для потока и парковок:
+lx570.bin   "Lexus LX 570", автор vladgolik13, CC BY 4.0
+  https://sketchfab.com/3d-models/lexus-lx-570-605997db34c445898e4e92c8f4524378
+tucson.bin  "2022 Hyundai Tucson L 270T", автор Ddiaz Design, CC BY-NC-SA 4.0, только некоммерческое использование
+  https://sketchfab.com/3d-models/2022-hyundai-tucson-l-270t-6e69767042b2453ea91d533076821636
+hongqi.bin  "2024 Hongqi H5 Ousado 40TD", автор Ddiaz Design, CC BY-NC-SA 4.0, только некоммерческое использование
+  https://sketchfab.com/3d-models/2024-hongqi-h5-ousado-40td-e703635b2e394924ba8fc2e771f4380a
+Переделки tucson.bin и hongqi.bin распространяются на тех же условиях CC BY-NC-SA 4.0.
+
+Курьеры:
+scooter.bin "Sport Scooter - High Poly (Free, CC BY)", автор Iam_thearchitect, CC BY 4.0, упрощено программой tools/scooter.mjs
+  https://sketchfab.com/3d-models/sport-scooter-high-poly-free-cc-by-4abf8ec877b740faa78e23a46d5732d4

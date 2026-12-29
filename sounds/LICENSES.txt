@@ -1,0 +1,7 @@
+Записи с Freesound.org, нарезаны и обработаны программами tools/sounds.mjs и tools/engines.mjs.
+camry-0: "Slow moving car #2" (Toyota Camry 1992), guyburns, CC0, https://freesound.org/s/547556/
+camry-1: "08 Hyundai Sonata Motor", DigPro120, CC0, https://freesound.org/s/432636/
+camry-2, camry-3, camry-4, cobalt-1: "Elantra Engine Idle and Rev" (Hyundai Elantra 2004), microman502, CC0, https://freesound.org/s/865228/
+camry-5, camry-6, cobalt-0, cobalt-2…5: "Renault 19 underhood acceleration", lovretta, CC0, https://freesound.org/s/141240/
+lc300-*: "Vitara V6 engine", Keith Selmes, CC BY 4.0, https://freesound.org/s/249720/
+horn: "Horn 01c, Car Very long, Mini Countryman", Julien_Matthey, CC0, https://freesound.org/s/436587/

@@ -1,0 +1,3 @@
+Все исходные картинки CC0 (общественное достояние), переработаны программой tools/textures.mjs.
+Poly Haven (https://polyhaven.com): asphalt_04, pavement_03, red_brick, grey_plaster_02, concrete_wall_008, bark_brown_02, leafy_grass
+ambientCG (https://ambientcg.com): LeafSet024, LeafSet019, Grass001
