@@ -6,7 +6,7 @@
 
 A free 3D driving simulator set on the real streets of Almaty, Kazakhstan. No download, no install: open the link and drive.
 
-**Version:** 0.1.0 (test) · 30.12.2026
+**Version:** 0.2.0 (test) · 31.12.2026
 
 ### [▶ Play now in the browser](https://samatuly.github.io/almaty-drive/)
 
@@ -63,7 +63,7 @@ Three.js, TypeScript, WebGL and Vite. This repository contains the compiled buil
 ## Credits and licences
 
 - Map data: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL
-- Building heights: 3D-GloBFP (Che et al.), CC BY 4.0, modified; terrain: Terrain Tiles
+- Building heights: 3D-GloBFP (Che et al.), CC BY 4.0, modified; trees: Meta and WRI canopy height map (Tolan et al.), CC BY 4.0, modified; terrain: Terrain Tiles; pedestrians: MakeHuman, CC0
 - Car models and authors: [models/LICENSES.txt](models/LICENSES.txt). Some models are CC BY-NC-SA 4.0, so commercial use is not allowed
 - The game is not affiliated with any car maker or company mentioned
 
