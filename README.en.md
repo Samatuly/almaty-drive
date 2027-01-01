@@ -6,7 +6,7 @@
 
 A free 3D driving simulator set on the real streets of Almaty, Kazakhstan. No download, no install: open the link and drive.
 
-**Version:** 0.2.0 (test) · 31.12.2026
+**Version:** 0.3.0 (test) · 02.01.2027
 
 ### [▶ Play now in the browser](https://samatuly.github.io/almaty-drive/)
 
@@ -20,11 +20,13 @@ A free 3D driving simulator set on the real streets of Almaty, Kazakhstan. No do
 
 ## Features
 
+- **Story mode:** a young man from Saryagash arrives in Almaty in his father's Cobalt, drives passengers and food orders, and buys cars, homes and businesses. Includes an animated prologue and a finale
+- **Free driving** across the city
 - **The whole city:** about 210,000 buildings and 4,600 km of streets
 - **Landmarks:** Republic Square, Hotel Kazakhstan, Kok Tobe, Esentai Tower, MEGA, Central Stadium, the circus, Sayran bus station and more
 - **Bridges, interchanges and underpasses**, including Sain Street and Al-Farabi Avenue
 - **A living city:** traffic, buses, bus stops, traffic lights and pedestrians
-- **Three cars:** Toyota Camry, Chevrolet Cobalt and Land Cruiser 300, with interiors and real mirror reflections
+- **17 cars:** from Chevrolet Cobalt to Land Cruiser 300; Camry, Cobalt and Land Cruiser have detailed interiors, and the mirrors show the road
 - **City-wide map, search and routing**
 - **Day, dusk and night**, dry or wet roads
 - **Interface in Kazakh and Russian**
@@ -36,7 +38,7 @@ A free 3D driving simulator set on the real streets of Almaty, Kazakhstan. No do
 ## Getting started
 
 1. Open the [game link](https://samatuly.github.io/almaty-drive/).
-2. Pick a car and press the start button («Кеттік» / «Поехали»).
+2. Choose Story («Оқиға» / «История») or Free driving («Еркін жүріс» / «Свободная езда»).
 3. Chrome or Edge on a computer works best. If the game is slow, lower the quality in the settings.
 
 ## Controls
@@ -52,6 +54,7 @@ A free 3D driving simulator set on the real streets of Almaty, Kazakhstan. No do
 | B | look back |
 | R | return to the road |
 | M | map, search and route |
+| P | smartphone in story mode |
 | Esc | pause and settings |
 
 On a phone you can play with on-screen buttons. The mobile version is still being tested.

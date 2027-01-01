@@ -25,3 +25,26 @@ people.bin, people/*.webp: MakeHuman system assets (http://www.makehumancommunit
 
 trees.bin: форма деревьев, кроме ели, выращена генератором EZ-Tree (https://github.com/dgreenheck/ez-tree), MIT, Copyright (c) 2024 Daniel Greenheck. Листья и кора свои.
 trees.webp: готовый атлас веток, коры и дальних деревьев, собран самой игрой из trees.bin и наших фото листьев и коры (те же источники и условия).
+
+nexia.bin: Daewoo Nexia 2, Q.SARDOR, CC BY 4.0
+  https://sketchfab.com/3d-models/daewoo-nexia-2-046bb8f994c3472393551ac7f729a477. Упрощено.
+k5.bin: Kia K5, Nieve5677, CC BY 4.0
+  https://sketchfab.com/3d-models/kia-k5-b015bf91e7354418a2edcd62281a90fe. Упрощено.
+prado.bin: Tayota Prado 2010 3D Model, Betier Models, CC BY 4.0
+  https://sketchfab.com/3d-models/tayota-prado-2010-3d-model-acca60013e8b4adaaa0823389525b5b2. Упрощено.
+s680.bin: Mercedes-Benz S680 Maybach, Nieve5677, CC BY 4.0
+  https://sketchfab.com/3d-models/mercedes-benz-s680-maybach-652f9fc8a3da4853ac44e192fb66093f. Упрощено.
+cullinan.bin: Rolls Royce Cullinan, NewViStudios, CC BY 4.0
+  https://sketchfab.com/3d-models/rolls-royce-cullinan-61f16a1d5be2403abcdd8fa552f730f7. Упрощено.
+corolla.bin: 2014 Toyota Corolla E180 EU, Armored Wave, CC BY 4.0
+  https://sketchfab.com/3d-models/2014-toyota-corolla-e180-eu-with-interior-36f95efb0585464cae43a25a3b3392e8. Упрощено.
+tucson15.bin: 2015 Hyundai Tucson, razor24, CC BY 4.0
+  https://sketchfab.com/3d-models/2015-hyundai-tucson-7674a3bd168a451daf73fc0a33d39589. Упрощено.
+duster.bin: 2011 Dacia (Renault) Duster, razor24, CC BY 4.0
+  https://sketchfab.com/3d-models/2011-dacia-renault-duster-30bc2e09de66426bb67be72c95fa2476. Упрощено.
+eclass.bin: Mercedes E Class W212, Peter_D, CC BY 4.0
+  https://sketchfab.com/3d-models/mercedes-e-class-w212-119c5e10733142b197aa53b86f6aeb04. Упрощено.
+accent04.bin: Hyundai Accent (TaGAZ) 2004, panderlaike_design, CC BY 4.0
+  https://sketchfab.com/3d-models/hyundai-accent-tagaz-2004-b00b5faebc314e54aef423e46230e963. Упрощено.
+gazelle.bin: 3302, thehto, CC BY 4.0
+  https://sketchfab.com/3d-models/3302-f59647f516f54bbe896972a261d3df87. Упрощено.
